@@ -1,0 +1,20 @@
+{
+  "name": "icalendar",
+  "package": "icalendar",
+  "version": "1.0.0",
+  "title": "مكتبة icalendar — ملفات التقويم للغة APL",
+  "description": "ملفات التقويم. كلمات عربية للغة APL تلف حزمة icalendar.",
+  "entry": "icalendar_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "icalendar"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "icalendar"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-icalendar"
+}
